@@ -1,0 +1,9 @@
+{
+  "build": 1,
+  "version": "2.1",
+  "file": "lens-1.js",
+  "sha256": "fb5cb91f46e96d5302f408dfef237825f90825bd6af1f294469513397b06b27d",
+  "minShell": 1,
+  "publishedAt": "2026-11-03T10:34:06.798Z",
+  "sig": "9VYhnqeprwptbpeBlRqsr6/U/uRv8y2ExqmLp7ANC0SpKTVRSoG6VqI2PHxqtU1/wrsceoPAeX1NBi9toX7MmQ=="
+}
